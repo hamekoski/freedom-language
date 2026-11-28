@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://freedom-language.com/</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://freedom-language.com/cae/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://freedom-language.com/cae/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://freedom-language.com/en/cae/"/>
+  </url>
+  <url>
+    <loc>https://freedom-language.com/en/cae/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://freedom-language.com/cae/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://freedom-language.com/en/cae/"/>
+  </url>
+  <url>
+    <loc>https://freedom-language.com/ielts/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://freedom-language.com/ielts/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://freedom-language.com/en/ielts/"/>
+  </url>
+  <url>
+    <loc>https://freedom-language.com/en/ielts/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://freedom-language.com/ielts/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://freedom-language.com/en/ielts/"/>
+  </url>
+</urlset>

@@ -28,4 +28,8 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://freedom-language.com/ielts/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://freedom-language.com/en/ielts/"/>
   </url>
+  <url>
+    <loc>https://freedom-language.com/free/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
 </urlset>

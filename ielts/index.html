@@ -323,22 +323,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 .cyc-cta .price small{color:#fff;opacity:.8}.cyc-cta .btn{background:#fff;color:#1c2a8c;border-color:#fff}
 .cyc-cta p{margin:0;max-width:52ch}
 .cyc-cta .price{font-size:40px}
-/* christmas offer */
-.xmas{position:relative;margin-top:28px;border-radius:14px;padding:clamp(22px,3vw,36px);color:#fff;background:radial-gradient(circle at 12% 18%,rgba(255,255,255,.10) 0 2px,transparent 3px),radial-gradient(circle at 78% 30%,rgba(255,255,255,.12) 0 2px,transparent 3px),radial-gradient(circle at 40% 80%,rgba(255,255,255,.10) 0 2px,transparent 3px),radial-gradient(circle at 90% 85%,rgba(255,255,255,.10) 0 2px,transparent 3px),linear-gradient(135deg,#0f5132,#14532d 55%,#7f1d1d);border:3px double #e0b64a;box-shadow:0 0 0 6px color-mix(in srgb,#b91c1c 22%,transparent);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 32px;align-items:center}
-.xmas::before{content:"❄  ✦  ❄  ✦  ❄";position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--bg);color:#c0392b;padding:0 12px;font-size:15px;letter-spacing:2px;white-space:nowrap}
-.soft .xmas::before{background:var(--soft)}
-.xmas h3{font-size:clamp(22px,2.4vw,28px);color:#fff}
-.xmas .tag{display:inline-block;font-size:12.5px;font-weight:600;background:#e0b64a;color:#3b2a05;border-radius:99px;padding:3px 10px;margin-bottom:8px}
-.xmas p{margin:8px 0 0;opacity:.95}
-.xmas .price{font-size:clamp(40px,5vw,56px);color:#fff}
-.xmas .old{font:500 20px Inter,sans-serif;text-decoration:line-through;opacity:.7;margin-right:8px}
-.xmas .btn{background:#e0b64a;border-color:#e0b64a;color:#3b2a05;margin-top:10px}
-.btn.btn-xmas{gap:10px;color:#fff;background:linear-gradient(135deg,#0f5132,#14532d 55%,#7f1d1d);border:2px solid #e0b64a;box-shadow:0 0 0 4px color-mix(in srgb,#b91c1c 22%,transparent)}
-.btn.btn-xmas span{color:#e0b64a;font-size:17px;line-height:1;display:inline-block}
-@media(prefers-reduced-motion:no-preference){.btn.btn-xmas span{animation:twinkle 2.4s ease-in-out infinite}.btn.btn-xmas span+span{animation-delay:1.2s}}
-@keyframes twinkle{0%,100%{opacity:1;transform:scale(1) rotate(0)}50%{opacity:.55;transform:scale(.85) rotate(25deg)}}
-#xmas{scroll-margin-top:96px}
-@media(max-width:600px){.xmas{grid-template-columns:minmax(0,1fr)}}
 .extra-h{font-size:clamp(22px,2.4vw,28px);margin:30px 0 0}
 
 /* contact block + essay form */
@@ -363,21 +347,41 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 .essay-form .ef-status.ok{color:var(--p3)}.essay-form .ef-status.bad{color:var(--p2)}
 .essay-form .hp{position:absolute;left:-9999px}
 @media(max-width:760px){.essay-form{grid-template-columns:minmax(0,1fr)}.essay-form label,.essay-form label.half{grid-column:1/-1}}
+/* offer */
+.offer{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;margin-top:28px;align-items:stretch}
+.offer .plan{padding:clamp(20px,2.6vw,32px)}
+.offer .plan h3{font-size:clamp(21px,2.2vw,27px)}
+.offer .core .price{font-size:clamp(48px,6vw,68px)}
+.offer .btn{align-self:flex-start;margin-top:6px}
+.offer .plan ul{font-size:16px}
+.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.term{border:1px solid var(--rule);border-radius:10px;padding:18px 20px;background:var(--paper);display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px;align-items:center}
+.term .price{font-size:34px;min-width:2.6em}
+.term b{display:block;font-size:17px}
+.term p{margin:2px 0 0;font-size:15px;color:var(--mute)}
+.giftline{margin:18px 0 0;border-left:4px solid var(--p2);padding:4px 0 4px 16px;max-width:none}
+.essay-form label.check{flex-direction:row;align-items:center;gap:10px;grid-column:1/-1;min-height:44px}
+.essay-form label.check input{width:20px;height:20px;flex:none;margin:0}
+.essay-form label.check span{min-height:0}
+.sample{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:26px 0 18px}
+.sample figure{margin:0}.sample img{width:100%;height:auto;border:1px solid var(--rule);border-radius:10px}
+.sample figcaption{font-size:14.5px;color:var(--mute);margin-top:8px}
+@media(max-width:820px){.offer,.terms,.sample{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
 <a class="logo" href="#top"><span class="dots"><i></i><i></i><i></i><i></i></span>Четыре раунда · IELTS</a>
-<div class="links"><a href="#why">Почему это работает</a><a href="#criteria">Критерии</a><a href="#levels">Баллы IELTS</a><a href="#evidence">Откуда метод</a><a href="#how">Как организована работа</a><a href="#about">Обо мне</a><a href="#pricing">Цены</a><a href="#cycle">Доп. услуги</a><a href="#faq">Вопросы</a></div>
-<a class="btn" href="#contact" style="min-height:40px;padding:6px 16px;font-size:15px">Бесплатный мини-разбор</a>
+<div class="links"><a href="#why">Почему это работает</a><a href="#criteria">Критерии</a><a href="#levels">Баллы IELTS</a><a href="#evidence">Откуда метод</a><a href="#how">Как организована работа</a><a href="#cycle">Набор материалов</a><a href="#about">Обо мне</a><a href="#pricing">Цены</a><a href="#faq">Вопросы</a></div>
+<a class="btn" href="/free/" style="min-height:40px;padding:6px 16px;font-size:15px">Бесплатный набор</a>
 </div></nav>
 
 <header class="band hero" id="top"><div class="wrap">
 <div class="hero-top">
 <div>
 <h1>Обучающий разбор эссе для IELTS</h1>
-<p class="lede" style="margin-top:18px">Получите обучающий разбор вашего эссе для IELTS из четырёх блоков. Специально настроенный и проверенный агент даст вам обратную связь по всем аспектам эссе: Task Response, Coherence and Cohesion, Lexical Resource и Grammatical Range and Accuracy, а на еженедельных встречах вы узнаете, что делать лично вам, чтобы улучшить результат.</p>
-<div class="cta"><a class="btn btn-xmas" href="#xmas"><span aria-hidden="true">❄</span>Рождественская скидка<span aria-hidden="true">✦</span></a></div>
+<p class="lede" style="margin-top:18px">Получите обучающий разбор вашего эссе для IELTS из четырёх блоков. Специально настроенный и проверенный агент даст вам обратную связь по всем аспектам эссе: Task Response, Coherence and Cohesion, Lexical Resource и Grammatical Range and Accuracy, а на встрече, которая входит в каждый набор, вы узнаете, что делать лично вам, чтобы улучшить результат.</p>
+<div class="cta"><a class="btn" href="#pricing">Набор + разбор эссе</a><a class="btn ghost" href="/free/">Скачать бесплатный набор</a></div>
 </div>
 <div class="facts">
 <div><b>4</b><span>этапа разбора для каждого эссе</span></div>
@@ -419,7 +423,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 <p class="adv">Преимущества разбора в четыре приёма:</p>
 <ul class="points">
 <li><b>Когнитивная нагрузка распределяется лучше</b>Каждый раунд посвящён одному или двум связанным аспектам. Сначала можно сосредоточиться на содержании или аргументации, а грамматику оставить на потом.</li>
-<li><b>Продуктивнее используется время</b>Работа распределена по всему времени между встречами. Это активное развитие, а не пассивное ожидание оценки.</li>
+<li><b>Продуктивнее используется время</b>Вы работаете небольшими шагами: раунд, правка, следующий раунд. Это активное развитие, а не пассивное ожидание оценки.</li>
 <li><b>Работа идёт в правильном порядке</b>Нет смысла исправлять грамматику в абзаце, который вы всё равно перепишете. Сначала работаем над содержанием и аргументацией, грамматику оставляем на сладкое.</li>
 <li><b>В каждом раунде понятно, по какому критерию идёт разбор</b>Task Response, Coherence and Cohesion, Lexical Resource и Grammatical Range and Accuracy, как они опубликованы в дескрипторах IELTS Writing. <a href="#criteria">Как они связаны</a>.</li>
 </ul>
@@ -437,7 +441,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 <div class="rcard c3"><span class="k">3</span><strong>Сверка</strong><span class="crl">Критерии, над которыми вы только что работали</span><p>Вы получаете обратную связь: удались ли правки и не сломалось ли что-то по пути. Как мы и говорили, это сложный этап, поэтому у вас будет три попытки.</p></div>
 <div class="rcard c4"><span class="k">4</span><strong>Язык</strong><span class="crl">Lexical Resource · Grammatical Range and Accuracy</span><p>Коррекция серьёзных или повторяющихся ошибок, рекомендации по выбору лексики и структур на уровень C1.</p></div>
 </div>
-<p class="meet"><b>Еженедельная встреча</b>На еженедельной встрече я отвечаю на ваши вопросы и подсказываю, что лично вы можете сделать, чтобы улучшить результаты.</p>
+<p class="meet"><b>Встреча к каждому набору</b>На встрече я отвечаю на ваши вопросы и подсказываю, что лично вы можете сделать, чтобы улучшить результаты.</p>
 <div class="story" style="margin-top:28px">
 <h3>Я сам выучил язык таким способом</h3>
 <p>Я выучил немецкий с нуля до сертификата Goethe B1 за семь месяцев, без преподавателя, используя ИИ для обратной связи. Я был на вашем месте совсем недавно и знаю, как извлечь максимальную пользу из ИИ.</p>
@@ -557,10 +561,25 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 <div class="around">
 <div><h3>Что исправить, скажет машина</h3><p>Агент разбирает текст по критериям, по одному-два аспекта за раунд. Это машина делает быстро и хорошо: показывает, что уже получилось и что нужно исправить.</p></div>
 <div><h3>Есть вещи, которые машина не видит</h3><p>Часть ошибок идёт от невнимательности, но многие от «блокеров». Трудно обобщать, не даются сложные обороты, правка содержания раздувает текст, жалко выбросить красивую, но лишнюю фразу. Чат-бот этих причин не видит и повторяет одно и то же замечание.</p></div>
-<div><h3>Что делать вам, решим на встрече</h3><p>Главный вопрос, «что лично мне сделать, чтобы писать лучше», решается в разговоре с опытным преподавателем. Для этого и нужны еженедельные встречи, и в этом главная ценность пакета.</p></div>
+<div><h3>Что делать вам, решим на встрече</h3><p>Главный вопрос, «что лично мне сделать, чтобы писать лучше», решается в разговоре с опытным преподавателем. Для этого к каждому набору прилагается встреча на 30 минут, и в этом его главная ценность.</p></div>
 </div>
 </div></section>
-<section class="band soft" id="about"><div class="wrap about">
+<section class="band soft" id="cycle"><div class="wrap">
+<h2>Что входит в набор материалов</h2>
+<p class="lede" style="margin-top:14px">Трудно хорошо аргументировать, если для темы нет слов. Поэтому каждый набор посвящён одной теме, и вы проходите её целиком, от текста до эссе.</p>
+<div class="story why" style="margin:24px 0 0"><h3>Почему чтение и письмо стоит связать</h3>
+<p>Обычно письмо тренируют как отдельный навык: вы получаете вопрос на тему, о которой не думали, и должны на месте найти и идеи, и слова. Это проверка. По моему опыту, навык письма развивается лучше всего, когда отталкивается от только что прочитанного: вы пишете о том, что понимаете, и словами, которые только что выучили. Хороший преподаватель в классе строит этот мост. Если вы занимаетесь самостоятельно, я построю его для вас.</p></div>
+<div class="cycle">
+<div class="cstep"><span class="k">1</span><b>Текст для чтения</b><p>Текст на типичную для IELTS тему и вопросы в стиле Academic Reading.</p></div>
+<div class="cstep"><span class="k">2</span><b>Task 1</b><p>График или диаграмма по той же теме, советы и образец ответа.</p></div>
+<div class="cstep"><span class="k">3</span><b>Лексика</b><p>Полезные фразы с переводом. Список загружается в Quizlet и превращается в карточки.</p></div>
+<div class="cstep"><span class="k">4</span><b>Карта Task 2</b><p>Что именно просит задание, идеи для обеих сторон и фразы для аргументации.</p></div>
+<div class="cstep"><span class="k">5</span><b>Ваше эссе</b><p>Вы пишете Task 2 и присылаете мне. Эссе проходит все четыре раунда разбора.</p></div>
+</div>
+<div class="cyc-cta"><p>Набор материалов, разбор вашего эссе в четыре раунда и встреча на 30 минут.</p><div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap"><div class="price">€39</div><a class="btn" href="#contact" data-order="set">Заказать набор</a></div></div>
+</div></section>
+
+<section class="band" id="about"><div class="wrap about">
 <div class="photo"><img src="/img/alexander.jpg" alt="Портрет Александра Пронина" width="640" height="768"></div>
 <div>
 <h2>Здравствуйте, я Александр Пронин</h2>
@@ -575,90 +594,73 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 </div>
 </div></section>
 
-<section class="band" id="pricing"><div class="wrap">
-<h2>Пакеты и цены</h2>
-<p class="lede" style="margin-top:14px">Оплата помесячно в евро. Большинство выбирают Подготовку эссе на два-три месяца перед экзаменом.</p>
-<div class="plans">
-<div class="plan"><h3>Разовая проверка</h3><p class="who">Попробовать метод на одном эссе</p><div class="price">€29 <small>разово</small></div>
-<ul><li>1 эссе Task 2</li><li>Раунды 1, 2 и 4</li><li>Мой комментарий к каждому раунду</li><li>Ответ до 8 рабочих часов</li></ul></div>
-<div class="plan"><h3>Только разбор</h3><div class="price">€69 <small>/ мес.</small></div>
-<ul><li>2 эссе в месяц</li><li>Все 4 раунда</li><li>Мой комментарий к каждому раунду</li><li>Ответ до 8 рабочих часов</li></ul></div>
-<div class="plan core"><span class="tag">Чаще всего выбирают</span><h3>Подготовка эссе</h3><p class="who">Полная программа для большинства кандидатов IELTS</p><div class="price">€149 <small>/ мес.</small></div>
-<ul><li>4 эссе в месяц, одно в неделю</li><li>Все 4 раунда</li><li>4 встречи по 30 минут</li><li>Ежемесячный отчёт о прогрессе</li><li>Ответ до 8 рабочих часов</li></ul></div>
-<div class="plan"><h3>Интенсив перед экзаменом</h3><p class="who">За 1–3 месяца до экзамена</p><div class="price">€249 <small>/ мес.</small></div>
-<ul><li>4 эссе + 1 эссе Task 2 на время, в условиях экзамена (40 минут)</li><li>Все 4 раунда</li><li>4 встречи по 45 минут</li><li>2 набора материалов к текстам из вашего учебника</li><li>Ответ до 4 рабочих часов</li></ul></div>
-</div>
-<div class="extras">
-<div class="extra"><b>Три месяца сразу</b><div class="price">−10%</div>Скидка 10% при оплате любого тарифа на три месяца вперёд.</div>
-<div class="extra"><b>Проверка идёт в зачёт</b><div class="price">−€29</div>Перейдёте на пакет в течение 14 дней, и стоимость разовой проверки вычтем из первого месяца.</div>
-</div>
-<div class="xmas" id="xmas">
-<div><span class="tag">Только в декабре</span><h3>Рождественская скидка</h3><p>Тариф Подготовка эссе за €89 вместо €149 в первые два месяца: 4 эссе в месяц, все 4 раунда и 4 встречи по 30 минут.</p></div>
-<div><div class="price"><span class="old">€149</span>€89 <small style="color:#fff;opacity:.8">/ мес.</small></div><a class="btn" href="#contact">Записаться</a></div>
-</div>
 
+
+<section class="band soft" id="pricing"><div class="wrap">
+<h2>Цены</h2>
+<p class="lede" style="margin-top:14px">Основной вариант: набор материалов, разбор вашего эссе по нему и встреча со мной. Если материалы не нужны, пришлите своё эссе с темой и закажите только разбор.</p>
+<div class="offer">
+<div class="plan core"><span class="tag">Основной вариант</span><h3>Набор материалов + разбор эссе</h3><div class="price">€39 <small>за набор</small></div>
+<ul><li>Текст для чтения с вопросами в стиле IELTS</li><li>Task 1 с графиком и образцом ответа</li><li>Task 2 с картой задания и фразами</li><li>Лексика для Quizlet и ответы с пояснениями</li><li>Все 4 раунда разбора</li><li>Мой комментарий к каждому раунду</li><li>Встреча со мной онлайн, 30 минут</li><li>Ответ на каждый раунд до 8 рабочих часов</li></ul><a class="btn" href="#contact" data-order="set">Заказать набор</a></div>
+<div class="plan"><h3>Только разбор</h3><p class="who">Вы присылаете своё эссе и тему</p><div class="price">€29 <small>за эссе</small></div>
+<ul><li>Все 4 раунда разбора</li><li>Мой комментарий к каждому раунду</li><li>Ответ на каждый раунд до 8 рабочих часов</li></ul><a class="btn ghost" href="#contact" data-order="feedback">Прислать эссе</a></div>
+</div>
+<div class="terms">
+<div class="term"><div class="price">−15%</div><div><b>Восемь наборов сразу</b><p>Предоплата за восемь наборов с разбором и встречами: €265 вместо €312.</p></div></div>
+<div class="term"><div class="price">+50%</div><div><b>Срочный режим</b><p>Ответ на каждый раунд не позже чем через 4 рабочих часа. Доплата к обычной цене. Работает и в выходные.</p></div></div>
+</div>
+<p class="small">Рабочие часы: 10:00–18:00 по Белграду (CET).</p>
+<p class="giftline"><b>Попробовать бесплатно:</b> скачайте <a href="/free/">подарочный набор</a>, напишите по нему эссе и получите один раунд разбора структуры в подарок.</p>
 </div></section>
 
-<section class="band soft" id="cycle"><div class="wrap">
-<h2>Дополнительные услуги</h2>
-<h3 class="extra-h">Полный языковой цикл</h3>
-<p class="lede" style="margin-top:14px">Трудно хорошо аргументировать, если для темы нет слов. Это отдельный пакет, который можно добавить к любому тарифу: возможность каждую неделю работать с одной темой целиком, от статьи до эссе.</p>
-<div class="story why" style="margin:24px 0 0"><h3>Почему чтение и письмо стоит связать</h3>
-<p>Обычно письмо тренируют как отдельный навык: вы получаете вопрос на тему, о которой не думали, и должны на месте найти и идеи, и слова. Это проверка. По моему опыту, навык письма развивается лучше всего, когда отталкивается от только что прочитанного: вы пишете о том, что понимаете, и словами, которые только что выучили. Хороший преподаватель в классе строит этот мост. Если вы занимаетесь самостоятельно, я построю его для вас.</p></div>
-<div class="cycle">
-<div class="cstep"><span class="k">1</span><b>Свежая статья</b><p>Недавний материал в открытом доступе на типичную для IELTS тему. Читаете его на сайте издания.</p></div>
-<div class="cstep"><span class="k">2</span><b>Задания на чтение</b><p>Вопросы в стиле IELTS Reading по этой статье.</p></div>
-<div class="cstep"><span class="k">3</span><b>Карточки</b><p>Полезная лексика и сочетания по теме. Загружайте карточки в своё любимое приложение и учите в свободное время.</p></div>
-<div class="cstep"><span class="k">4</span><b>Идеи за и против</b><p>Аргументы из статьи, которые можно использовать или оспорить.</p></div>
-<div class="cstep"><span class="k">5</span><b>Два вопроса Task 2 на выбор</b><p>На ту же тему. Эссе на один из них проходит четыре раунда в рамках вашего тарифа.</p></div>
+<section class="band" id="proof"><div class="wrap">
+<h2>Как выглядит разбор</h2>
+<p class="lede" style="margin-top:14px">Пример разбора структуры, раунд 1. На первой странице ваш текст с пометками, на второй пояснения к каждой пометке.</p>
+<div class="sample">
+<figure><a href="/sample/feedback-sample.pdf" target="_blank" rel="noopener"><img src="/sample/feedback-page-1.png" alt="Страница 1: эссе с цветными пометками, список проверок и четыре комментария" width="1684" height="1190" loading="lazy"></a><figcaption>Страница 1: эссе с пометками</figcaption></figure>
+<figure><a href="/sample/feedback-sample.pdf" target="_blank" rel="noopener"><img src="/sample/feedback-page-2.png" alt="Страница 2: подробные пояснения к четырём комментариям" width="1684" height="1190" loading="lazy"></a><figcaption>Страница 2: пояснения</figcaption></figure>
 </div>
-<div class="cyc-cta"><p>Четыре набора в месяц, по одному в неделю. Добавляется к тарифу Подготовка эссе или Только разбор.</p><div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap"><div class="price">€39 <small>/ мес.</small></div><a class="btn" href="#contact">Добавить к тарифу</a></div></div>
-<div class="own">
-<div><h3>Или набор материалов к тексту из вашего учебника</h3>
-<p>Уже занимаетесь по учебнику для IELTS? Продолжайте читать по нему. Пришлите текст, на котором вы сейчас, и я соберу к нему набор материалов: задания на чтение, карточки, идеи и два вопроса Task 2.</p>
-<p class="fmt"><b>Проверка эссе в набор не входит.</b> Чтобы получить обратную связь по эссе на один из этих вопросов, возьмите разовую проверку за €29 или один из пакетов.</p>
-<p class="fmt"><b>Как прислать:</b> лучше всего текстовым файлом. Чёткий скан в PDF тоже подойдёт.</p></div>
-<div><div class="price">€19 <small>за набор материалов</small></div>
-<ul><li>Только материалы: задания, карточки, идеи, вопросы</li><li>Набор делается только для вас, по присланному тексту</li><li>Я присылаю новые материалы, сам текст не пересылаю</li><li>Ваш текст удаляется, как только набор готов</li><li>Два набора материалов в месяц входят в Интенсив перед экзаменом</li></ul></div>
-</div>
+<a class="btn ghost" href="/sample/feedback-sample.pdf" target="_blank" rel="noopener">Открыть пример в PDF</a>
 </div></section>
 
-<section class="band" id="faq"><div class="wrap two">
+<section class="band soft" id="faq"><div class="wrap two">
 <div><h2>Вопросы</h2><p class="lede" style="margin-top:14px">Если чего-то здесь нет, спросите меня напрямую. Эта страница есть и на <a href="/en/ielts/">английском</a>, а для <a href="/cae/">CAE</a> есть отдельная страница.</p></div>
 <div>
 <details><summary>Вы скажете, какой у меня балл?</summary><p>Нет. Баллы ставят только экзаменаторы IELTS, а я их не предсказываю. Вы получаете обратную связь по каждому из четырёх критериев, нацеленную на C1. Как C1 соотносится со шкалой IELTS, объясняет <a href="#levels">раздел о баллах</a>, по опубликованным сравнениям самих экзаменационных организаций.</p></details>
 <details><summary>Вы связаны с IELTS?</summary><p>Нет. «Четыре раунда» — независимый сервис. Я не экзаменатор IELTS, и этот сервис не связан с British Council, IDP и Cambridge University Press &amp; Assessment, которые проводят экзамен, и не одобрен ими.</p></details>
 <details><summary>Academic или General Training?</summary><p>Оба. Эссе Task 2 устроено одинаково в обеих версиях экзамена, поэтому и подготовка одна и та же.</p></details>
-<details><summary>А как же Task 1?</summary><p>Пока подготовка охватывает Task 2, эссе, которое весит вдвое больше Task 1 в оценке за Writing. Task 1 планирую добавить позже.</p></details>
-<details><summary>Мне нужно самому пользоваться нейросетями?</summary><p>Нет. Вы присылаете эссе и получаете обратную связь по раундам: агент, настроенный по моей методике, показывает, что исправить. А на встречах мы разбираем, что лично вам сделать, чтобы писать лучше. Промпты и настройки остаются на мне.</p></details>
+<details><summary>А как же Task 1?</summary><p>В наборе есть Task 1 с советами и образцом ответа, чтобы вы проверили себя сами. Разбираю я пока только Task 2, эссе, которое весит вдвое больше Task 1 в оценке за Writing. Разбор Task 1 планирую добавить позже.</p></details>
+<details><summary>Мне нужно самому пользоваться нейросетями?</summary><p>Нет. Вы присылаете эссе и получаете обратную связь по раундам: агент, настроенный по моей методике, показывает, что исправить. А на встречах, которые входят в наборы, мы разбираем, что лично вам сделать, чтобы писать лучше. Промпты и настройки остаются на мне.</p></details>
 <details><summary>Это же просто ChatGPT?</summary><p>Нет. Если попросить чат-бота «проверить эссе», он выдаст всё сразу, без порядка, а стоит с ним поспорить, он снимет даже верное замечание. Здесь пошаговая методика по открытым критериям IELTS: она последовательно показывает, что исправить. А преподаватель помогает понять, почему что-то не получается именно у вас, и решить, что с этим делать.</p></details>
-<details><summary>С какого уровня можно начинать?</summary><p>С уверенного B2. Если не уверены, начните с разовой проверки, и я скажу, насколько ваше письмо далеко от C1.</p></details>
+<details><summary>С какого уровня можно начинать?</summary><p>С уверенного B2. Если не уверены, закажите разбор одного эссе, и я скажу, насколько ваше письмо далеко от C1.</p></details>
 <details><summary>На каком языке проходят встречи?</summary><p>На английском, а объяснения на русском, когда так быстрее.</p></details>
 </div>
 </div></section>
 
 <section class="band contact" id="contact"><div class="wrap two">
-<div><h2 style="color:#fff">Начните с бесплатного мини-разбора</h2>
-<p class="lede" style="margin-top:14px">Пришлите одно эссе Task 2. Вы получите раунд по структуре с моими комментариями и короткую заметку о том, над чем работать в первую очередь. Беру несколько эссе в неделю.</p></div>
+<div><h2 style="color:#fff">Начните с бесплатного набора</h2>
+<p class="lede" style="margin-top:14px">Скачайте <a href="/free/">подарочный набор</a>, напишите по нему эссе Task 2 и пришлите мне. Вы бесплатно получите один раунд разбора структуры с моими комментариями и короткую заметку о том, над чем работать в первую очередь.</p></div>
 <div class="contacts">
 <a href="mailto:essay@freedom-language.com"><span>✉</span><span>essay@freedom-language.com<small>Почта: пришлите эссе и дату экзамена</small></span></a>
 <a href="https://wa.me/381621483564" target="_blank" rel="noopener"><span>☎</span><span>+381 62 148 35 64<small>WhatsApp: напишите, и я отвечу</small></span></a>
 </div>
 </div>
 <div class="wrap"><form class="essay-form" id="essay-form" novalidate>
-<div class="ef-head"><h3>Или отправьте эссе через форму</h3><p>Пришлите одно эссе, и я верну раунд по структуре с комментариями.</p></div>
+<div class="ef-head"><h3>Заказать набор или прислать эссе</h3><p>Выберите, что вам нужно. Я отвечу на почту и пришлю условия оплаты.</p></div>
 <input type="hidden" name="from_name" value="freedom-language.com">
-<input type="hidden" name="subject" value="Эссе с сайта">
+<input type="hidden" name="subject" value="Заявка с сайта">
 <input type="hidden" name="page" value="IELTS RU">
 <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="full"><span>Что вас интересует?</span><select name="order" id="order" required><option value="">Выберите</option><option data-k="set">Набор материалов + разбор эссе</option><option data-k="feedback">Только разбор моего эссе</option><option data-k="pack">Восемь наборов с разбором (−15%)</option><option data-k="free">Бесплатный раунд по подарочному набору</option></select></label>
 <label class="half"><span>Имя</span><input name="name" autocomplete="name" required></label>
 <label class="half"><span>Email <small>· Сюда придёт разбор</small></span><input type="email" name="email" autocomplete="email" required></label>
 <label><span>WhatsApp или Telegram <small>· необязательно</small></span><input name="whatsapp_telegram"></label>
 <label><span>Экзамен</span><select name="exam" required><option value="CAE">CAE (C1 Advanced)</option><option value="IELTS" selected>IELTS Writing Task 2</option></select></label>
 <label><span>Дата экзамена <small>· необязательно</small></span><input name="exam_date" placeholder="например, июнь 2027"></label>
-<label class="full"><span>Эссе <small>· Вставьте текст эссе или ссылку на Google Docs. Если есть задание, добавьте и его.</small></span><textarea name="essay" rows="10" required></textarea></label>
+<label class="full"><span>Эссе <small>· Для заказа набора не нужно. Вставьте текст эссе или ссылку на Google Docs. Если есть задание, добавьте и его.</small></span><textarea name="essay" rows="10"></textarea></label>
 <label class="full"><span>Комментарий <small>· необязательно</small></span><textarea name="comment" rows="3"></textarea></label>
-<div class="ef-foot"><button class="btn" type="submit">Отправить эссе</button><p>Данные из формы нужны только для того, чтобы ответить вам.</p></div>
+<label class="check"><input type="checkbox" name="urgent" value="да"><span>Срочно: ответ до 4 рабочих часов, +50% к цене</span></label>
+<div class="ef-foot"><button class="btn" type="submit">Отправить</button><p>Данные из формы нужны только для того, чтобы ответить вам.</p></div>
 <p class="ef-status" id="ef-status" role="status" aria-live="polite"></p>
 </form></div></section>
 
@@ -688,12 +690,20 @@ f.addEventListener('submit',async e=>{e.preventDefault();
  const key=window.W3F_ACCESS_KEY||'';
  if(!/^[0-9a-f-]{30,}$/i.test(key)){say('Не получилось отправить. Напишите, пожалуйста, на почту или в WhatsApp.','bad');return}
  const d=Object.fromEntries(new FormData(f));d.access_key=key;
- d.subject=d.subject+': '+d.exam+' · '+d.name;
+ d.subject=d.subject+': '+d.order+(d.urgent?' · СРОЧНО':'')+' · '+d.exam+' · '+d.name;
  const b=f.querySelector('button');b.disabled=true;say('Отправляю…');
  try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});
-  const j=await r.json();if(r.ok&&j.success){say('Спасибо! Эссе отправлено. Я свяжусь с вами по указанной почте.','ok');f.reset()}else say('Не получилось отправить. Напишите, пожалуйста, на почту или в WhatsApp.','bad')}
+  const j=await r.json();if(r.ok&&j.success){say('Спасибо! Заявка отправлена. Я свяжусь с вами по указанной почте.','ok');f.reset()}else say('Не получилось отправить. Напишите, пожалуйста, на почту или в WhatsApp.','bad')}
  catch(_){say('Не получилось отправить. Напишите, пожалуйста, на почту или в WhatsApp.','bad')}
  b.disabled=false});}
+</script>
+<script>
+{const s=document.getElementById('order'),e=document.querySelector('#essay-form [name=essay]');
+const need=()=>{const k=s.selectedOptions[0].dataset.k;e.required=k==='feedback'||k==='free'};
+const pick=k=>{const o=[...s.options].find(o=>o.dataset.k===k);if(o){s.value=o.value;need()}};
+s.addEventListener('change',need);
+document.querySelectorAll('a[data-order]').forEach(a=>a.addEventListener('click',()=>pick(a.dataset.order)));
+pick(new URLSearchParams(location.search).get('order'));}
 </script>
 </body>
 </html>

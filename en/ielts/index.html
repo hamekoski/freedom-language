@@ -324,13 +324,33 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 .essay-form .ef-status.ok{color:var(--p3)}.essay-form .ef-status.bad{color:var(--p2)}
 .essay-form .hp{position:absolute;left:-9999px}
 @media(max-width:760px){.essay-form{grid-template-columns:minmax(0,1fr)}.essay-form label,.essay-form label.half{grid-column:1/-1}}
+/* offer */
+.offer{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;margin-top:28px;align-items:stretch}
+.offer .plan{padding:clamp(20px,2.6vw,32px)}
+.offer .plan h3{font-size:clamp(21px,2.2vw,27px)}
+.offer .core .price{font-size:clamp(48px,6vw,68px)}
+.offer .btn{align-self:flex-start;margin-top:6px}
+.offer .plan ul{font-size:16px}
+.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.term{border:1px solid var(--rule);border-radius:10px;padding:18px 20px;background:var(--paper);display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px;align-items:center}
+.term .price{font-size:34px;min-width:2.6em}
+.term b{display:block;font-size:17px}
+.term p{margin:2px 0 0;font-size:15px;color:var(--mute)}
+.giftline{margin:18px 0 0;border-left:4px solid var(--p2);padding:4px 0 4px 16px;max-width:none}
+.essay-form label.check{flex-direction:row;align-items:center;gap:10px;grid-column:1/-1;min-height:44px}
+.essay-form label.check input{width:20px;height:20px;flex:none;margin:0}
+.essay-form label.check span{min-height:0}
+.sample{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:26px 0 18px}
+.sample figure{margin:0}.sample img{width:100%;height:auto;border:1px solid var(--rule);border-radius:10px}
+.sample figcaption{font-size:14.5px;color:var(--mute);margin-top:8px}
+@media(max-width:820px){.offer,.terms,.sample{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
 <a class="logo" href="#top"><span class="dots"><i></i><i></i><i></i><i></i></span>Four Rounds · IELTS</a>
-<div class="links"><a href="#why">Why it works</a><a href="#criteria">Criteria</a><a href="#levels">Band scores</a><a href="#evidence">Evidence</a><a href="#how">How it works</a><a href="#cycle">Language cycle</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
-<a class="btn" href="#contact" style="min-height:40px;padding:6px 16px;font-size:15px">Book a free mini-check</a>
+<div class="links"><a href="#why">Why it works</a><a href="#criteria">Criteria</a><a href="#levels">Band scores</a><a href="#evidence">Evidence</a><a href="#how">How it works</a><a href="#cycle">What's in a set</a><a href="#pricing">Prices</a><a href="#faq">FAQ</a></div>
+<a class="btn" href="/free/" style="min-height:40px;padding:6px 16px;font-size:15px">Free set</a>
 </div></nav>
 
 <header class="band hero" id="top"><div class="wrap">
@@ -338,7 +358,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 <div>
 <h1>IELTS Task 2 essay coaching that fixes one thing at a time</h1>
 <p class="lede" style="margin-top:18px">Every essay goes through four feedback rounds: structure, argument, a check of your rewrite, then language. You focus on one aspect per draft, the feedback aims your writing at Advanced (C1) level, and I review every round before it reaches you.</p>
-<div class="cta"><a class="btn" href="#pricing">Join the founding pilot</a><a class="btn ghost" href="#levels">What about my band?</a></div>
+<div class="cta"><a class="btn" href="#pricing">Set + essay feedback</a><a class="btn ghost" href="/free/">Download a free set</a></div>
 </div>
 <div class="facts">
 <div><b>4</b><span>focused feedback rounds on every essay</span></div>
@@ -398,7 +418,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 <div class="rcard c3"><span class="k">3</span><strong>Revision check</strong><span class="crl">The criteria you just worked on</span><p>Confirms that your rewrite worked, and flags anything it broke.</p><p><em>Value:</em> you know the fix landed before you move on.</p></div>
 <div class="rcard c4"><span class="k">4</span><strong>Language</strong><span class="crl">Lexical Resource · Grammatical Range and Accuracy</span><p>Errors that change the meaning, repeated errors with a rule, and C1 upgrades in vocabulary and grammar, each with its fix.</p><p><em>Value:</em> the language is polished once, on the final text.</p></div>
 </div>
-<p class="cap">Plus a 30-minute weekly session in the core package to talk through what came up.</p>
+<p class="cap">Plus a 30-minute live session with every set to talk through what came up.</p>
 <div class="story" style="margin-top:28px">
 <h3>I learned a language this way myself</h3>
 <p>I taught myself German from zero to a Goethe B1 certificate in seven months, with no teacher, using AI as my feedback tool: write, get feedback, fix, repeat. I know what this method feels like from the student's side, and where it needs a teacher.</p>
@@ -524,35 +544,25 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 </div>
 <div class="around">
 <div><h3>Checked by a teacher</h3><p>Every round is reviewed before you see it. I correct what the AI gets wrong and add what it misses.</p></div>
-<div><h3>Weekly live session</h3><p>30 minutes a week to go over patterns in your writing and plan the next essay.</p></div>
-<div><h3>Progress you can see</h3><p>A short monthly progress note against the four criteria, plus a quick survey after each essay so the coaching adapts to you.</p></div>
+<div><h3>A live session with every set</h3><p>30 minutes to go over patterns in your writing and work out what you can do about them.</p></div>
+<div><h3>Progress you can see</h3><p>Round 3 shows what your rewrite fixed and what is still open. A quick survey after each essay helps me adapt the feedback to you.</p></div>
 </div>
 </div></section>
 
+
 <section class="band soft" id="cycle"><div class="wrap">
-<div class="addon">
-<div><h2>Add-on: the full language cycle</h2>
-<p class="lede" style="margin-top:14px">You can't argue well about a topic you have no words for. Each week we build one cycle around a fresh article, so you read, learn the language and collect ideas before you write.</p></div>
-<div><div class="price">€39 <small>/ month</small></div><a class="btn" href="#contact" style="margin-top:10px">Add it to my plan</a></div>
-</div>
+<h2>What's in a set of materials</h2>
+<p class="lede" style="margin-top:14px">You can't argue well about a topic you have no words for. So each set covers one topic, and you work through it from the reading to the essay.</p>
 <div class="story why" style="margin:24px 0 0"><h3>Why reading and writing belong together</h3>
-<p>Most practice treats writing as a separate skill: you get a question on a topic you haven't thought about and have to find both the ideas and the words on the spot. That is a test. In my experience, writing grows fastest when it comes out of something you've just read, because you write about what you understand, with the words you've just learned. A good classroom teacher builds that bridge. If you're preparing on your own, this cycle builds it for you.</p></div>
+<p>Most practice treats writing as a separate skill: you get a question on a topic you haven't thought about and have to find both the ideas and the words on the spot. That is a test. In my experience, writing grows fastest when it comes out of something you've just read, because you write about what you understand, with the words you've just learned. A good classroom teacher builds that bridge. If you're preparing on your own, each set builds it for you.</p></div>
 <div class="cycle">
-<div class="cstep"><span class="k">1</span><b>A current article</b><p>A recent, freely available piece on a typical IELTS topic. You read it on the publisher's site.</p></div>
-<div class="cstep"><span class="k">2</span><b>Reading tasks</b><p>Questions in the style of IELTS Reading, built on the article.</p></div>
-<div class="cstep"><span class="k">3</span><b>Flashcards</b><p>The useful topic vocabulary and collocations, collected into a flashcard set.</p></div>
-<div class="cstep"><span class="k">4</span><b>Ideas for both sides</b><p>Arguments for and against from the article, ready to use or argue with.</p></div>
-<div class="cstep"><span class="k">5</span><b>Two Task 2 questions</b><p>On the same topic. Your essay then goes through the four feedback rounds in your plan.</p></div>
+<div class="cstep"><span class="k">1</span><b>A reading passage</b><p>A text on a typical IELTS topic, with questions in the style of Academic Reading.</p></div>
+<div class="cstep"><span class="k">2</span><b>Task 1</b><p>A chart or graph on the same topic, with advice and a model answer.</p></div>
+<div class="cstep"><span class="k">3</span><b>Vocabulary</b><p>Useful phrases with Russian translations. Quizlet turns the list into flashcards.</p></div>
+<div class="cstep"><span class="k">4</span><b>A Task 2 map</b><p>What the question asks you to do, ideas for both sides and phrases to argue with.</p></div>
+<div class="cstep"><span class="k">5</span><b>Your essay</b><p>You write the Task 2 essay and send it to me. It goes through all four feedback rounds.</p></div>
 </div>
-<p class="small">Four sets a month, one a week, alongside Writing Coaching or Essay Feedback.</p>
-<div class="own">
-<div><h3>Or get a reading materials set for your own coursebook text</h3>
-<p>Already using an IELTS book? Keep reading from it. Send me the reading text you're on, and I'll build a materials set around it: reading tasks, flashcards, ideas and two Task 2 questions.</p>
-<p class="fmt"><b>Essay feedback is not included.</b> To get your essay on one of these questions checked, use the €29 Essay Check or a monthly plan.</p>
-<p class="fmt"><b>How to send it:</b> a text file is ideal. A clear scanned PDF works too.</p></div>
-<div><div class="price">€19 <small>per materials set</small></div>
-<ul><li>Materials only: tasks, flashcards, ideas, questions</li><li>Built for you only, from the text you send</li><li>I send back the new materials, never the text itself</li><li>Your text is deleted once the set is ready</li><li>Two materials sets a month are included in the Exam Intensive</li></ul></div>
-</div>
+<div class="addon"><p style="margin:0">A set of materials, four rounds of feedback on your essay and a 30-minute live session.</p><div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap"><div class="price">€39</div><a class="btn" href="#contact" data-order="set">Order a set</a></div></div>
 </div></section>
 
 <section class="band" id="about"><div class="wrap about">
@@ -570,40 +580,33 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 </div>
 </div></section>
 
+
+
 <section class="band soft" id="pricing"><div class="wrap">
-<h2>Packages and prices</h2>
-<p class="lede" style="margin-top:14px">Paid monthly in euros. Most students choose Writing Coaching for the two or three months before their test.</p>
-<div class="plans">
-<div class="plan"><h3>Essay Check</h3><p class="who">Try the method on one essay</p><div class="price">€29 <small>one-off</small></div>
-<ul><li>1 Task 2 essay</li><li>Rounds 1, 2 and 4</li><li>My comment on each round</li><li>48 h per round</li></ul></div>
-<div class="plan"><h3>Essay Feedback</h3><p class="who">Self-driven students on a budget</p><div class="price">€69 <small>/ month</small></div>
-<ul><li>2 essays a month</li><li>All 4 rounds</li><li>My comment on each round</li><li>48 h per round</li></ul></div>
-<div class="plan core"><span class="tag">Most popular</span><h3>Writing Coaching</h3><p class="who">The full programme for most IELTS candidates</p><div class="price">€149 <small>/ month</small></div>
-<ul><li>4 essays a month, one a week</li><li>All 4 rounds</li><li>4 × 30-min weekly sessions</li><li>Monthly progress note</li><li>24–48 h per round</li></ul></div>
-<div class="plan"><h3>Exam Intensive</h3><p class="who">1–3 months before the test</p><div class="price">€249 <small>/ month</small></div>
-<ul><li>4 essays + 1 timed 40-minute Task 2</li><li>All 4 rounds</li><li>4 × 45-min weekly sessions</li><li>2 reading materials sets from your coursebook</li><li>Criterion-by-criterion report, 24 h per round</li></ul></div>
+<h2>Prices</h2>
+<p class="lede" style="margin-top:14px">The main offer is a set of materials, feedback on the essay you write from it and a live session with me. If you don't need materials, send your own essay and topic and order feedback only.</p>
+<div class="offer">
+<div class="plan core"><span class="tag">Main offer</span><h3>Set of materials + essay feedback</h3><div class="price">€39 <small>per set</small></div>
+<ul><li>Reading passage with IELTS-style questions</li><li>Task 1 with a chart and a model answer</li><li>Task 2 with a task map and a phrase bank</li><li>Quizlet word list and an answer key with explanations</li><li>All 4 feedback rounds</li><li>My comment on each round</li><li>A 30-minute live session with me online</li><li>A reply to each round within 8 working hours</li></ul><a class="btn" href="#contact" data-order="set">Order a set</a></div>
+<div class="plan"><h3>Feedback only</h3><p class="who">You send your own essay and topic</p><div class="price">€29 <small>per essay</small></div>
+<ul><li>All 4 feedback rounds</li><li>My comment on each round</li><li>A reply to each round within 8 working hours</li></ul><a class="btn ghost" href="#contact" data-order="feedback">Send an essay</a></div>
 </div>
-<div class="extras">
-<div class="extra"><b>Full language cycle</b><div class="price">€39 <small>/ month</small></div>A weekly set around a current article: reading tasks, flashcards, ideas and two Task 2 questions.</div>
-<div class="extra"><b>Three months prepaid</b><div class="price">10% off</div>Writing Coaching for about €400 instead of €447, which fits a typical three-month prep window.</div>
-<div class="extra"><b>Essay Check counts as credit</b><div class="price">−€29</div>Upgrade within 14 days and the Essay Check is taken off your first month.</div>
+<div class="terms">
+<div class="term"><div class="price">−15%</div><div><b>Eight sets prepaid</b><p>Pay for eight sets with feedback and live sessions in advance: €265 instead of €312.</p></div></div>
+<div class="term"><div class="price">+50%</div><div><b>Urgent</b><p>A reply to each round within 4 working hours at most. Added to the usual price. Weekends included.</p></div></div>
 </div>
-<div class="pilot">
-<div><h3>Founding pilot: 5 places</h3><p>Writing Coaching at a founding price for your first two months, in return for honest feedback through short surveys and, if you're happy, a testimonial.</p></div>
-<div><div class="price">€89 <small style="color:#fff;opacity:.8">/ month</small></div><a class="btn" href="#contact">Apply for a place</a></div>
-</div>
+<p class="small">Working hours: 10:00–18:00 Belgrade time (CET).</p>
+<p class="giftline"><b>Try it free:</b> download a <a href="/free/">free set</a>, write the essay from it and get one feedback round on structure as a gift.</p>
 </div></section>
 
 <section class="band" id="proof"><div class="wrap">
 <h2>What the feedback looks like</h2>
-<div class="proof">
-<div class="ph"><span class="phl">Placeholder: sample feedback output</span>
-<p>Add one anonymised Task 2 essay here, shown at draft 1 and at the final draft, with the four rounds of feedback and your comments.</p>
-<p>Show the outputs only, never the prompts.</p></div>
-<div class="ph"><span class="phl">Placeholder: student testimonial</span>
-<blockquote>The student's own words about what changed in their writing.</blockquote>
-<p>Name or initials and, if they choose to share it, their official IELTS result, with their permission.</p></div>
+<p class="lede" style="margin-top:14px">A sample of round 1, structure. Page 1 is your essay with numbered marks, and page 2 explains each mark.</p>
+<div class="sample">
+<figure><a href="/sample/feedback-sample.pdf" target="_blank" rel="noopener"><img src="/sample/feedback-page-1.png" alt="Page 1: the essay with coloured marks, a list of checks and four notes" width="1684" height="1190" loading="lazy"></a><figcaption>Page 1: the essay with marks</figcaption></figure>
+<figure><a href="/sample/feedback-sample.pdf" target="_blank" rel="noopener"><img src="/sample/feedback-page-2.png" alt="Page 2: the four notes explained in full" width="1684" height="1190" loading="lazy"></a><figcaption>Page 2: the notes explained</figcaption></figure>
 </div>
+<a class="btn ghost" href="/sample/feedback-sample.pdf" target="_blank" rel="noopener">Open the sample as a PDF</a>
 </div></section>
 
 <section class="band soft" id="faq"><div class="wrap two">
@@ -612,36 +615,38 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 <details><summary>Will you tell me my band score?</summary><p>No. Only IELTS examiners award bands, and I don't predict them. You get feedback on each of the four criteria, aimed at C1. The <a href="#levels">band scores section</a> explains how C1 compares with the IELTS scale, using the test organisations' own published comparisons.</p></details>
 <details><summary>Are you connected to IELTS?</summary><p>No. Four Rounds is independent. I'm not an IELTS examiner, and this service is not affiliated with or endorsed by the British Council, IDP or Cambridge University Press &amp; Assessment, which run the test.</p></details>
 <details><summary>Academic or General Training?</summary><p>Both. The Task 2 essay works the same way in both versions of the test, so the coaching is the same.</p></details>
-<details><summary>What about Task 1?</summary><p>For now the coaching covers Task 2, the essay, which carries twice the weight of Task 1 in your Writing score. Task 1 support is planned for later.</p></details>
+<details><summary>What about Task 1?</summary><p>Each set has a Task 1 with advice and a model answer, so you can check yourself. My feedback covers Task 2 for now, the essay, which carries twice the weight of Task 1 in your Writing score. Feedback on Task 1 is planned for later.</p></details>
 <details><summary>Do I need to use AI tools myself?</summary><p>No. You send me your essay and get back feedback I've checked and commented on. I run the method and keep it consistent for every student.</p></details>
 <details><summary>Isn't this just ChatGPT?</summary><p>No. Asking a chatbot to "check my essay" gives you everything at once with no order and no one checking it. This is a step-by-step method built around the public IELTS criteria, and a teacher reviews every round, catches mistakes and adds what the AI misses.</p></details>
-<details><summary>What level do I need to start?</summary><p>A solid B2. If you're not sure, start with the Essay Check and I'll tell you honestly how far your writing is from C1.</p></details>
+<details><summary>What level do I need to start?</summary><p>A solid B2. If you're not sure, order feedback on one essay and I'll tell you honestly how far your writing is from C1.</p></details>
 <details><summary>In which language are the sessions?</summary><p>English, with explanations in Russian whenever that's quicker.</p></details>
 </div>
 </div></section>
 
 <section class="band contact" id="contact"><div class="wrap two">
-<div><h2 style="color:#fff">Start with a free mini-check</h2>
-<p class="lede" style="margin-top:14px">Send me one Task 2 essay. You'll get the structure round with my comments and a short note on what to work on first. I take a few each week.</p></div>
+<div><h2 style="color:#fff">Start with a free set</h2>
+<p class="lede" style="margin-top:14px">Download a <a href="/free/">free set</a>, write the Task 2 essay from it and send it to me. You'll get one free feedback round on structure, with my comments and a short note on what to work on first.</p></div>
 <div class="contacts">
 <a href="mailto:essay@freedom-language.com"><span>✉</span><span>essay@freedom-language.com<small>Email: send your essay and exam date</small></span></a>
 <a href="https://wa.me/381621483564" target="_blank" rel="noopener"><span>☎</span><span>+381 62 148 35 64<small>WhatsApp: message me and I'll reply</small></span></a>
 </div>
 </div>
 <div class="wrap"><form class="essay-form" id="essay-form" novalidate>
-<div class="ef-head"><h3>Or send your essay with this form</h3><p>Send one essay and I'll return the structure round with my comments.</p></div>
+<div class="ef-head"><h3>Order a set or send an essay</h3><p>Choose what you need. I'll reply by email with how to pay.</p></div>
 <input type="hidden" name="from_name" value="freedom-language.com">
-<input type="hidden" name="subject" value="Essay from the website">
+<input type="hidden" name="subject" value="Request from the website">
 <input type="hidden" name="page" value="IELTS EN">
 <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="full"><span>What would you like?</span><select name="order" id="order" required><option value="">Choose</option><option data-k="set">Set of materials + essay feedback</option><option data-k="feedback">Feedback only, on my own essay</option><option data-k="pack">Eight sets with feedback (15% off)</option><option data-k="free">Free round with a gift set</option></select></label>
 <label class="half"><span>Name</span><input name="name" autocomplete="name" required></label>
 <label class="half"><span>Email <small>· Your feedback goes here</small></span><input type="email" name="email" autocomplete="email" required></label>
 <label><span>WhatsApp or Telegram <small>· optional</small></span><input name="whatsapp_telegram"></label>
 <label><span>Exam</span><select name="exam" required><option value="CAE">CAE (C1 Advanced)</option><option value="IELTS" selected>IELTS Writing Task 2</option></select></label>
 <label><span>Exam date <small>· optional</small></span><input name="exam_date" placeholder="e.g. June 2027"></label>
-<label class="full"><span>Essay <small>· Paste your essay or a Google Docs link. If you have the task, add it too.</small></span><textarea name="essay" rows="10" required></textarea></label>
+<label class="full"><span>Essay <small>· Not needed to order a set. Paste your essay or a Google Docs link. If you have the task, add it too.</small></span><textarea name="essay" rows="10"></textarea></label>
 <label class="full"><span>Message <small>· optional</small></span><textarea name="comment" rows="3"></textarea></label>
-<div class="ef-foot"><button class="btn" type="submit">Send essay</button><p>The details you enter are only used to reply to you.</p></div>
+<label class="check"><input type="checkbox" name="urgent" value="yes"><span>Urgent: a reply within 4 working hours, +50% on the price</span></label>
+<div class="ef-foot"><button class="btn" type="submit">Send</button><p>The details you enter are only used to reply to you.</p></div>
 <p class="ef-status" id="ef-status" role="status" aria-live="polite"></p>
 </form></div></section>
 
@@ -668,12 +673,20 @@ f.addEventListener('submit',async e=>{e.preventDefault();
  const key=window.W3F_ACCESS_KEY||'';
  if(!/^[0-9a-f-]{30,}$/i.test(key)){say('Something went wrong. Please email me or message me on WhatsApp instead.','bad');return}
  const d=Object.fromEntries(new FormData(f));d.access_key=key;
- d.subject=d.subject+': '+d.exam+' · '+d.name;
+ d.subject=d.subject+': '+d.order+(d.urgent?' · URGENT':'')+' · '+d.exam+' · '+d.name;
  const b=f.querySelector('button');b.disabled=true;say('Sending…');
  try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});
-  const j=await r.json();if(r.ok&&j.success){say("Thank you! Your essay has been sent. I'll reply to the email you gave.",'ok');f.reset()}else say('Something went wrong. Please email me or message me on WhatsApp instead.','bad')}
+  const j=await r.json();if(r.ok&&j.success){say("Thank you! Your request has been sent. I'll reply to the email you gave.",'ok');f.reset()}else say('Something went wrong. Please email me or message me on WhatsApp instead.','bad')}
  catch(_){say('Something went wrong. Please email me or message me on WhatsApp instead.','bad')}
  b.disabled=false});}
+</script>
+<script>
+{const s=document.getElementById('order'),e=document.querySelector('#essay-form [name=essay]');
+const need=()=>{const k=s.selectedOptions[0].dataset.k;e.required=k==='feedback'||k==='free'};
+const pick=k=>{const o=[...s.options].find(o=>o.dataset.k===k);if(o){s.value=o.value;need()}};
+s.addEventListener('change',need);
+document.querySelectorAll('a[data-order]').forEach(a=>a.addEventListener('click',()=>pick(a.dataset.order)));
+pick(new URLSearchParams(location.search).get('order'));}
 </script>
 </body>
 </html>

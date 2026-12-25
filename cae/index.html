@@ -304,6 +304,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 .essay-form .ef-status.ok{color:var(--p3)}.essay-form .ef-status.bad{color:var(--p2)}
 .essay-form .hp{position:absolute;left:-9999px}
 @media(max-width:760px){.essay-form{grid-template-columns:minmax(0,1fr)}.essay-form label,.essay-form label.half{grid-column:1/-1}}
+/* keep headings clear of the sticky menu */
+html{scroll-padding-top:calc(var(--navh,64px) + 8px)}
+nav .links{gap:2px 14px;font-size:14px}
+nav .links{order:3;flex-basis:100%}
 /* offer */
 .offer{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;margin-top:28px;align-items:stretch}
 .offer .plan{padding:clamp(20px,2.6vw,32px)}
@@ -329,7 +333,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 <body>
 <nav><div class="wrap">
 <a class="logo" href="#top"><span class="dots"><i></i><i></i><i></i><i></i></span>Четыре раунда</a>
-<div class="links"><a href="#develop">Почему это работает</a><a href="#evidence">Данные</a><a href="#how">Как организована работа</a><a href="#cycle">Набор материалов</a><a href="#about">Обо мне</a><a href="#pricing">Цены</a><a href="#faq">Вопросы</a></div>
+<div class="links"><a href="#proof">Пример разбора</a><a href="#develop">Почему это работает</a><a href="#evidence">Данные</a><a href="#how">Как организована работа</a><a href="#cycle">Набор материалов</a><a href="#about">Обо мне</a><a href="#pricing">Цены</a><a href="#faq">Вопросы</a></div>
 <a class="btn" href="#contact" data-order="free" style="min-height:40px;padding:6px 16px;font-size:15px">Бесплатный раунд</a>
 </div></nav>
 
@@ -348,6 +352,16 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 </div>
 </div>
 </div></header>
+
+<section class="band" id="proof"><div class="wrap">
+<h2>Как выглядит разбор</h2>
+<p class="lede" style="margin-top:14px">Пример разбора структуры, раунд 1. На первой странице ваш текст с пометками, на второй пояснения к каждой пометке. Это эссе для IELTS. Разбор для CAE устроен так же, но идёт по критериям Cambridge.</p>
+<div class="sample">
+<figure><a href="/sample/feedback-sample.pdf" target="_blank" rel="noopener"><img src="/sample/feedback-page-1.png" alt="Страница 1: эссе с цветными пометками, список проверок и четыре комментария" width="1684" height="1190" loading="lazy"></a><figcaption>Страница 1: эссе с пометками</figcaption></figure>
+<figure><a href="/sample/feedback-sample.pdf" target="_blank" rel="noopener"><img src="/sample/feedback-page-2.png" alt="Страница 2: подробные пояснения к четырём комментариям" width="1684" height="1190" loading="lazy"></a><figcaption>Страница 2: пояснения</figcaption></figure>
+</div>
+<a class="btn ghost" href="/sample/feedback-sample.pdf" target="_blank" rel="noopener">Открыть пример в PDF</a>
+</div></section>
 
 <section class="desk" aria-label="Пример эссе с четырьмя раундами обратной связи"><div class="wrap">
 <div class="rounds" role="group" aria-label="Выберите раунд">
@@ -525,16 +539,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 </div>
 <p class="small">Рабочие часы: 10:00–18:00 по Белграду (CET).</p>
 <p class="giftline"><b>Попробовать бесплатно:</b> <a href="#contact" data-order="free">пришлите эссе CAE</a> и получите один раунд разбора структуры.</p>
-</div></section>
-
-<section class="band" id="proof"><div class="wrap">
-<h2>Как выглядит разбор</h2>
-<p class="lede" style="margin-top:14px">Пример разбора структуры, раунд 1. На первой странице ваш текст с пометками, на второй пояснения к каждой пометке. Это эссе для IELTS. Разбор для CAE устроен так же, но идёт по критериям Cambridge.</p>
-<div class="sample">
-<figure><a href="/sample/feedback-sample.pdf" target="_blank" rel="noopener"><img src="/sample/feedback-page-1.png" alt="Страница 1: эссе с цветными пометками, список проверок и четыре комментария" width="1684" height="1190" loading="lazy"></a><figcaption>Страница 1: эссе с пометками</figcaption></figure>
-<figure><a href="/sample/feedback-sample.pdf" target="_blank" rel="noopener"><img src="/sample/feedback-page-2.png" alt="Страница 2: подробные пояснения к четырём комментариям" width="1684" height="1190" loading="lazy"></a><figcaption>Страница 2: пояснения</figcaption></figure>
-</div>
-<a class="btn ghost" href="/sample/feedback-sample.pdf" target="_blank" rel="noopener">Открыть пример в PDF</a>
 </div></section>
 
 <section class="band soft" id="faq"><div class="wrap two">

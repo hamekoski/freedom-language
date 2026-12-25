@@ -324,6 +324,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 .essay-form .ef-status.ok{color:var(--p3)}.essay-form .ef-status.bad{color:var(--p2)}
 .essay-form .hp{position:absolute;left:-9999px}
 @media(max-width:760px){.essay-form{grid-template-columns:minmax(0,1fr)}.essay-form label,.essay-form label.half{grid-column:1/-1}}
+/* keep headings clear of the sticky menu */
+html{scroll-padding-top:calc(var(--navh,64px) + 8px)}
+nav .links{gap:2px 14px;font-size:14px}
+nav .links{order:3;flex-basis:100%}
 /* offer */
 .offer{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;margin-top:28px;align-items:stretch}
 .offer .plan{padding:clamp(20px,2.6vw,32px)}
@@ -349,7 +353,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 <body>
 <nav><div class="wrap">
 <a class="logo" href="#top"><span class="dots"><i></i><i></i><i></i><i></i></span>Four Rounds · IELTS</a>
-<div class="links"><a href="#why">Why it works</a><a href="#criteria">Criteria</a><a href="#levels">Band scores</a><a href="#evidence">Evidence</a><a href="#how">How it works</a><a href="#cycle">What's in a set</a><a href="#pricing">Prices</a><a href="#faq">FAQ</a></div>
+<div class="links"><a href="#proof">Sample feedback</a><a href="#why">Why it works</a><a href="#criteria">Criteria</a><a href="#levels">Band scores</a><a href="#evidence">Evidence</a><a href="#how">How it works</a><a href="#cycle">What's in a set</a><a href="#pricing">Prices</a><a href="#faq">FAQ</a></div>
 <a class="btn" href="/free/" style="min-height:40px;padding:6px 16px;font-size:15px">Free set</a>
 </div></nav>
 
@@ -368,6 +372,16 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 </div>
 </div>
 </div></header>
+
+<section class="band" id="proof"><div class="wrap">
+<h2>What the feedback looks like</h2>
+<p class="lede" style="margin-top:14px">A sample of round 1, structure. Page 1 is your essay with numbered marks, and page 2 explains each mark.</p>
+<div class="sample">
+<figure><a href="/sample/feedback-sample.pdf" target="_blank" rel="noopener"><img src="/sample/feedback-page-1.png" alt="Page 1: the essay with coloured marks, a list of checks and four notes" width="1684" height="1190" loading="lazy"></a><figcaption>Page 1: the essay with marks</figcaption></figure>
+<figure><a href="/sample/feedback-sample.pdf" target="_blank" rel="noopener"><img src="/sample/feedback-page-2.png" alt="Page 2: the four notes explained in full" width="1684" height="1190" loading="lazy"></a><figcaption>Page 2: the notes explained</figcaption></figure>
+</div>
+<a class="btn ghost" href="/sample/feedback-sample.pdf" target="_blank" rel="noopener">Open the sample as a PDF</a>
+</div></section>
 
 <section class="desk" aria-label="Sample IELTS essay with four feedback rounds"><div class="wrap">
 <div class="rounds" role="group" aria-label="Choose a feedback round">
@@ -597,16 +611,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 </div>
 <p class="small">Working hours: 10:00–18:00 Belgrade time (CET).</p>
 <p class="giftline"><b>Try it free:</b> download a <a href="/free/">free set</a>, write the essay from it and get one feedback round on structure as a gift.</p>
-</div></section>
-
-<section class="band" id="proof"><div class="wrap">
-<h2>What the feedback looks like</h2>
-<p class="lede" style="margin-top:14px">A sample of round 1, structure. Page 1 is your essay with numbered marks, and page 2 explains each mark.</p>
-<div class="sample">
-<figure><a href="/sample/feedback-sample.pdf" target="_blank" rel="noopener"><img src="/sample/feedback-page-1.png" alt="Page 1: the essay with coloured marks, a list of checks and four notes" width="1684" height="1190" loading="lazy"></a><figcaption>Page 1: the essay with marks</figcaption></figure>
-<figure><a href="/sample/feedback-sample.pdf" target="_blank" rel="noopener"><img src="/sample/feedback-page-2.png" alt="Page 2: the four notes explained in full" width="1684" height="1190" loading="lazy"></a><figcaption>Page 2: the notes explained</figcaption></figure>
-</div>
-<a class="btn ghost" href="/sample/feedback-sample.pdf" target="_blank" rel="noopener">Open the sample as a PDF</a>
 </div></section>
 
 <section class="band soft" id="faq"><div class="wrap two">
